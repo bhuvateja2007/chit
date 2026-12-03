@@ -1,0 +1,6 @@
+{
+  "name": "CHITS — Royal Parlor 5-Player Deduction Game",
+  "description": "Five-player turn-based royal parlor game of folded chits (Raja, Rani, Mantri, Police, Donga) with 3D Three.js tabletop, server-authoritative room codes, private role security, and Gemini Decision-1 tactical scoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

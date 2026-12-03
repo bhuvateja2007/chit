@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="goldCoin" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#FFF0B8" />
+      <stop offset="45%" stop-color="#F3CF7A" />
+      <stop offset="85%" stop-color="#C88D28" />
+      <stop offset="100%" stop-color="#7D520E" />
+    </radialGradient>
+  </defs>
+  <circle cx="32" cy="32" r="29" fill="url(#goldCoin)" stroke="#5E3C08" stroke-width="2.5" />
+  <circle cx="32" cy="32" r="23" fill="none" stroke="#5E3C08" stroke-width="1.5" stroke-dasharray="3 2" />
+  <path d="M 21 38 L 24 23 L 32 30 L 40 23 L 43 38 Z" fill="#4A2E05" />
+  <rect x="21" y="40" width="22" height="3.5" rx="1.5" fill="#4A2E05" />
+</svg>

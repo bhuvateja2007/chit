@@ -1,0 +1,16 @@
+{
+  "images": {
+    "tabletop_background": "/src/assets/images/tabletop_background_1796295390477.jpg",
+    "role_raja": "/src/assets/images/role_raja_1796295390882.jpg",
+    "role_rani": "/src/assets/images/role_rani_1796295392056.jpg",
+    "role_mantri": "/src/assets/images/role_mantri_1796295393222.jpg",
+    "role_police": "/src/assets/images/role_police_1796295390787.jpg",
+    "role_donga": "/src/assets/images/role_donga_1796295394663.jpg",
+    "chit_folded": "/assets/images/chit_folded.svg",
+    "chit_unfolded": "/assets/images/chit_unfolded.svg",
+    "lc_coin_emblem": "/assets/images/lc_coin_emblem.svg"
+  },
+  "audio": {
+    "bgm_parlor_lounge": "procedural://bgm_parlor_lounge"
+  }
+}

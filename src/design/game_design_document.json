@@ -1,0 +1,32 @@
+{
+  "gameId": "chits-royal-parlor-5p",
+  "title": "CHITS — Royal Parlor 5-Player Deduction Game",
+  "genre": "5-Player Turn-Based Social Deduction & Parlor Tabletop Game",
+  "strictPlayerCapacity": {
+    "minPlayers": 5,
+    "maxPlayers": 5,
+    "activePlayers": 5,
+    "totalChits": 5,
+    "uniqueRoles": ["RAJA", "RANI", "MANTRI", "DONGA", "POLICE"]
+  },
+  "scoringRules": {
+    "ruleA_policeCorrect": {
+      "POLICE": 5,
+      "DONGA": 0,
+      "RAJA": 3,
+      "RANI": 3,
+      "MANTRI": 3
+    },
+    "ruleB_policeWrong": {
+      "POLICE": 0,
+      "DONGA": 5,
+      "RAJA": 3,
+      "RANI": 3,
+      "MANTRI": 3
+    }
+  },
+  "securityModel": {
+    "privateRoleAssignment": "Server-authoritative secret deck; only the player claiming a chit receives their private role before RESULT phase.",
+    "roomCodeValidation": "Exact 6-character active room code verified against server room registry."
+  }
+}
